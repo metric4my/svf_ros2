@@ -1,0 +1,39 @@
+# Build, experiment, and target output directories
+**/build/
+**/exp/
+**/real_targets/
+
+# Compiled bitcode, IR, JSON artifacts, logs, and binaries
+*.bc
+*.ll
+*.json
+*.log
+*.o
+*.so
+*.a
+*.out
+.analysis.lock
+
+# Freeze verification snapshots
+**/before
+**/after
+
+# Python and OS caches
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Workspace external dependencies, benchmarks, local configs, and standalone repos
+/.agents/
+/.aws/
+/.codex/
+/benchmarks/
+/bitcode/
+/dependencies/
+/docs/
+/experiments/
+/scripts/
+/tools/
+/projects/lockset-entry/
+/projects/ros2-race/
